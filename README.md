@@ -11,6 +11,7 @@ A logistic regression model that estimates the probability of a U.S. recession s
 - **2008 Financial Crisis:** flagged 14 months before it started
 - **2020 COVID recession:** missed, as expected for a sudden external shock
 - **Notable false alarm:** 2022–23 yield curve inversion, which was not followed by a recession
+- Latest (Sep 2025) recession probability: 44.0%
 
 ## How it works
 
