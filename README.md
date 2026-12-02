@@ -2,15 +2,15 @@
 
 A logistic regression model that estimates the probability of a U.S. recession starting within the next 12 months, using live economic data from the Federal Reserve (FRED).
 
-![Recession probability chart](recession_probability.png)
+<img width="2080" height="800" alt="model_results" src="https://github.com/user-attachments/assets/cca7b97a-ac63-4314-b01c-2ae513493838" />
+
 
 ## Results
 
-<!-- Fill these in after you run the script -->
-- **Out-of-sample AUC:** X.XX (trained on 1983–2005, tested on 2006–present)
-- **2008 Financial Crisis:** flagged X months before it started
-- **2020 COVID recession:** X
-- **Current recession probability:** X%
+- **Out-of-sample AUC:** 0.79 (trained on 1982–2005, tested on 2006–present)
+- **2008 Financial Crisis:** flagged 14 months before it started
+- **2020 COVID recession:** missed, as expected for a sudden external shock
+- **Notable false alarm:** 2022–23 yield curve inversion, which was not followed by a recession
 
 ## How it works
 
